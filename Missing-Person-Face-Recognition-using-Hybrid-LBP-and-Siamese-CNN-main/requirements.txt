@@ -1,0 +1,7 @@
+opencv-python
+torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu113
+ultralytics
+scikit-learn
+scikit-image
+!pip install tensorflow==2.4.1 tensorflow-gpu==2.4.1 opencv-python matplotlib
+streamlit
